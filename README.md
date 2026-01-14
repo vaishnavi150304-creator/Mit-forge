@@ -21,7 +21,7 @@ A premium React-based social platform for MIT ADT students to connect, showcase 
    npm run dev
    ```
 
-3. Open your browser to the local URL (usually http://localhost:5173).
+3. Open your browser to URL ( https://mit-network-757e9.web.app).
 
 ## Tech Stack
 
